@@ -1,0 +1,12 @@
+# Virtual env
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Banco local (cada um cria o seu)
+db.sqlite
+
+# Configs locais
+.env
